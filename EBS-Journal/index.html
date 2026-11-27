@@ -143,14 +143,32 @@
         <p>지난날의 말씀과 묵상을 다시 돌아보세요.</p>
       </div>
 
-      <input
-        type="search"
-        id="searchInput"
-        class="search-input"
-        placeholder="날짜 또는 성경 본문 검색..."
-      >
+      
+<div class="archive-filters">
 
-      <div id="archiveList" class="archive-list"></div>
+  <div class="filter-group">
+    <label for="bookFilter">Bible Book</label>
+    <select id="bookFilter">
+      <option value="all">전체 성경</option>
+    </select>
+  </div>
+
+  <div class="filter-group">
+    <label for="searchInput">Search Journal</label>
+    <input
+      type="search"
+      id="searchInput"
+      class="search-input"
+      placeholder="날짜, 성경 구절, 묵상 내용 검색..."
+    >
+  </div>
+
+</div>
+
+<div id="archiveCount" class="archive-count"></div>
+
+<div id="archiveList" class="archive-list"></div>
+
     </section>
 
   </main>
