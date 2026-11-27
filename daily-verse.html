@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오늘의 말씀 | EBS Journal</title>
+  <link rel="stylesheet" href="daily-verse.css">
+  <script src="daily-verse.js" defer></script>
+</head>
+<body>
+  <header class="verse-header">
+    <a href="index.html" class="back-link">← 나의 성경 기록</a>
+    <p class="eyebrow">DAILY BIBLE VERSE</p>
+    <h1>오늘의 말씀</h1>
+    <p class="subtitle">오늘 하루, 마음에 새기는 말씀</p>
+  </header>
+
+  <main class="verse-container">
+    <section class="verse-card">
+      <p class="today-label">TODAY'S VERSE</p>
+
+      <div id="verse-loading">오늘의 말씀을 불러오고 있어요...</div>
+
+      <div id="verse-content" hidden>
+        <h2 id="verse-reference"></h2>
+        <blockquote id="verse-text"></blockquote>
+        <p id="verse-version"></p>
+        <p id="verse-copyright"></p>
+      </div>
+
+      <div id="verse-error" hidden>
+        말씀을 불러오지 못했습니다.
+        <p>인터넷 연결을 확인하고 다시 시도해 주세요.</p>
+      </div>
+
+      <button id="reload-verse" type="button">
+        말씀 다시 불러오기
+      </button>
+    </section>
+
+    
+<section class="reflection-card">
+  <p class="reflection-label">MY REFLECTION</p>
+  <h2>오늘의 묵상</h2>
+  <p class="reflection-description">
+    오늘 말씀을 읽으며 느낀 점과
+    하나님께 드리고 싶은 기도를 기록해 보세요.
+  </p>
+
+  <label for="reflection-title">묵상 제목</label>
+  <input
+    type="text"
+    id="reflection-title"
+    placeholder="오늘의 묵상 제목을 적어보세요."
+  >
+
+  <label for="reflection-content">나의 묵상 기록</label>
+  <textarea
+    id="reflection-content"
+    placeholder="오늘 말씀을 통해 느낀 점은 무엇인가요?
+
+어떤 부분이 마음에 와닿았나요?
+
+오늘 하루 실천하고 싶은 것은 무엇인가요?"
+    rows="9"
+  ></textarea>
+
+  <div class="reflection-actions">
+    <span id="save-message">작성한 내용은 이 브라우저에 저장됩니다.</span>
+    <button id="save-reflection" type="button">
+      묵상 저장하기
+    </button>
+  </div>
+</section>
+
+<a href="index.html" class="home-link">
+  성경 기록 페이지로 돌아가기
+</a>
+
+    <a href="index.html" class="home-link">
+      성경 기록 페이지로 돌아가기
+    </a>
+  </main>
+</body>
+</html>
