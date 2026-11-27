@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My EBS Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo" id="homeLink">My EBS Journal</a>
+    <nav>
+      <button id="calendarNav">Calendar</button>
+      <button id="archiveNav">My Archive</button>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- 첫 화면: 달력 -->
+    <section id="calendarPage">
+      <div class="intro">
+        <p class="eyebrow">ENGLISH BIBLE STUDY</p>
+        <h1>My Daily Word</h1>
+        <p>매일의 말씀을 읽고, 기억하고, 기록하는 공간</p>
+      </div>
+
+      <section class="calendar-card">
+        <div class="calendar-top">
+          <button id="prevMonth" aria-label="이전 달">←</button>
+          <h2 id="monthTitle"></h2>
+          <button id="nextMonth" aria-label="다음 달">→</button>
+        </div>
+
+        <div class="weekdays">
+          <span>Sun</span>
+          <span>Mon</span>
+          <span>Tue</span>
+          <span>Wed</span>
+          <span>Thu</span>
+          <span>Fri</span>
+          <span>Sat</span>
+        </div>
+
+        <div id="calendarGrid" class="calendar-grid"></div>
+
+        <p class="calendar-guide">
+          ● 말씀 기록이 있는 날
+        </p>
+      </section>
+
+      <div class="bottom-quote">
+        “Your word is a lamp for my feet,
+        a light on my path.”
+        <span>Psalm 119:105</span>
+      </div>
+    </section>
+
+    <!-- 두 번째 화면: 말씀 기록 -->
+    <section id="journalPage" class="hidden">
+      <button class="back-button" id="backToCalendar">
+        ← 달력으로 돌아가기
+      </button>
+
+      <div class="page-heading">
+        <p class="eyebrow">DAILY BIBLE STUDY</p>
+        <h1>Today's Journal</h1>
+        <p id="selectedDateText"></p>
+      </div>
+
+      <form id="journalForm">
+
+        <div class="form-card">
+          <label for="bibleReading">
+            01. Bible Reading
+            <span>오늘 읽은 성경 본문</span>
+          </label>
+          <input
+            id="bibleReading"
+            type="text"
+            placeholder="예: John 3:16–21"
+          >
+        </div>
+
+        <div class="form-card">
+          <label for="keyVerse">
+            02. Key Verse
+            <span>기억하고 싶은 핵심 말씀</span>
+          </label>
+          <textarea
+            id="keyVerse"
+            rows="4"
+            placeholder="오늘 가장 기억하고 싶은 성경 구절을 적어보세요."
+          ></textarea>
+        </div>
+
+        <div class="form-card">
+          <label for="keyPoints">
+            03. Key Points
+            <span>말씀의 핵심 내용 정리</span>
+          </label>
+          <textarea
+            id="keyPoints"
+            rows="6"
+            placeholder="오늘 읽은 말씀의 핵심 내용과 이해한 점을 정리해 보세요."
+          ></textarea>
+        </div>
+
+        <div class="form-card">
+          <label for="reflection">
+            04. My Reflection
+            <span>나의 느낀 점과 묵상</span>
+          </label>
+          <textarea
+            id="reflection"
+            rows="8"
+            placeholder="말씀을 읽으면서 느낀 점, 나의 일상과 연결되는 부분, 앞으로 실천하고 싶은 점을 적어보세요."
+          ></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="save-button">
+            Save My Journal
+          </button>
+          <button type="button" id="deleteButton" class="delete-button">
+            기록 삭제
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- 세 번째 화면: 기록 모아보기 -->
+    <section id="archivePage" class="hidden">
+      <button class="back-button" id="archiveBack">
+        ← 달력으로 돌아가기
+      </button>
+
+      <div class="page-heading">
+        <p class="eyebrow">MY COLLECTION</p>
+        <h1>My Archive</h1>
+        <p>지난날의 말씀과 묵상을 다시 돌아보세요.</p>
+      </div>
+
+      <input
+        type="search"
+        id="searchInput"
+        class="search-input"
+        placeholder="날짜 또는 성경 본문 검색..."
+      >
+
+      <div id="archiveList" class="archive-list"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>MY EBS JOURNAL</p>
+    <p>Keep His words in your heart.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<div class="backup-area">
+  <button type="button" id="exportButton">
+    기록 백업하기 ↓
+  </button>
+
+  <button type="button" id="importButton">
+    백업 파일 불러오기 ↑
+  </button>
+
+  <input
+    type="file"
+    id="importFile"
+    accept=".json,application/json"
+    hidden
+  >
+</div>
