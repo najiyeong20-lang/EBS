@@ -1,0 +1,144 @@
+
+.community-container {
+  max-width: 850px;
+  margin: auto;
+  padding: 30px 22px 100px;
+}
+
+.community-heading {
+  text-align: center;
+  padding: 70px 0 45px;
+}
+
+.community-heading h1 {
+  font-size: 35px;
+  font-weight: 500;
+  margin: 20px 0;
+}
+
+.community-heading p {
+  color: #7e8990;
+  font-size: 14px;
+}
+
+.login-area {
+  text-align: center;
+  padding: 25px;
+  background: #eee9df;
+  border-radius: 10px;
+  margin-bottom: 45px;
+}
+
+.login-area button,
+#journalForm button {
+  border: none;
+  background: #344b60;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+#logoutButton {
+  background: #8b8174;
+  margin-left: 8px;
+}
+
+#writeArea,
+#myRecords,
+.public-area {
+  margin-top: 40px;
+}
+
+#writeArea h2,
+#myRecords h2,
+.public-area h2 {
+  font-size: 23px;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+#journalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#journalForm label {
+  font-size: 14px;
+  color: #596775;
+  margin-top: 12px;
+}
+
+#journalForm input,
+#journalForm select,
+#journalForm textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd9d1;
+  border-radius: 5px;
+  background: white;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+#journalForm textarea {
+  resize: vertical;
+  line-height: 1.8;
+}
+
+.record-card {
+  padding: 25px;
+  border: 1px solid #e5e1d9;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  background: #fff;
+}
+
+.record-card h3 {
+  margin: 12px 0;
+  font-size: 20px;
+}
+
+.record-card p {
+  white-space: pre-wrap;
+  line-height: 1.8;
+  color: #687681;
+  font-size: 14px;
+}
+
+.record-meta {
+  font-size: 12px;
+  color: #a18a65;
+}
+
+.record-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.record-actions button {
+  padding: 8px 13px;
+  border: 1px solid #ddd9d1;
+  background: #f8f7f3;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#formMessage {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #627d69;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .community-heading h1 {
+    font-size: 27px;
+  }
+}

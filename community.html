@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>함께 나누기 | EBS</title>
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="community.css">
+</head>
+
+<body>
+
+<header class="main-header">
+  <a href="index.html" class="logo">My EBS Journal</a>
+  <nav>
+    <a href="index.html">HOME</a>
+    <a href="daily-verse.html">오늘의 말씀</a>
+    <a href="bible-study.html">바이블 스터디</a>
+    <a href="manual.html">사용 설명서</a>
+  </nav>
+</header>
+
+<main class="community-container">
+
+  <section class="community-heading">
+    <p class="eyebrow">COMMUNITY</p>
+    <h1>함께 말씀을 나누어요.</h1>
+    <p>서로의 묵상과 성경 공부를 나누는 공간입니다.</p>
+  </section>
+
+  <section class="login-area">
+    <p id="loginStatus">로그인이 필요합니다.</p>
+    <button id="loginButton">Google 로그인</button>
+    <button id="logoutButton" hidden>로그아웃</button>
+  </section>
+
+  <section id="writeArea" hidden>
+
+    <h2>나의 말씀 기록</h2>
+
+    <form id="journalForm">
+
+      <label for="category">기록 분류</label>
+      <select id="category" required>
+        <option value="오늘의 말씀">오늘의 말씀</option>
+        <option value="바이블 스터디">바이블 스터디</option>
+      </select>
+
+      <label for="title">제목</label>
+      <input id="title" type="text" placeholder="기록 제목" required>
+
+      <label for="content">내용</label>
+      <textarea id="content" rows="7"
+        placeholder="오늘 읽은 말씀과 느낀 점을 기록해 보세요."
+        required></textarea>
+
+      <label for="isPublic">공개 설정</label>
+      <select id="isPublic">
+        <option value="false">비공개 - 나만 보기</option>
+        <option value="true">공개 - 다른 사람과 나누기</option>
+      </select>
+
+      <button type="submit">기록 저장하기</button>
+
+    </form>
+
+    <p id="formMessage"></p>
+
+  </section>
+
+  <section id="myRecords" hidden>
+    <h2>나의 기록 관리</h2>
+    <div id="myRecordList"></div>
+  </section>
+
+  <section class="public-area">
+    <h2>함께 나누는 말씀</h2>
+    <div id="publicRecords">
+      <p>공개 기록을 불러오는 중입니다.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>MY EBS JOURNAL</p>
+  <p>Keep His words in your heart.</p>
+</footer>
+
+<script type="module" src="community.js"></script>
+
+</body>
+</html>

@@ -237,3 +237,21 @@ body {
     flex-direction: column;
   }
 }
+.site-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 18px 15px;
+  border-bottom: 1px solid #e9e2d6;
+}
+
+.site-nav a {
+  color: #777064;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: #a18b68;
+}
