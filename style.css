@@ -389,3 +389,58 @@ footer {
     flex-direction: column;
   }
 }
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Gowun+Dodum&display=swap');
+
+/* 전체 기본 글씨체 */
+body {
+  font-family: 'Gowun Dodum', sans-serif;
+}
+
+/* 홈페이지 상단 */
+.header {
+  font-family: 'Gowun Dodum', sans-serif;
+}
+
+/* My EBS Journal 로고 */
+.header .logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -1px;
+  color: #665746;
+  text-decoration: none;
+}
+
+/* 상단 메뉴 전체 */
+.header nav {
+  font-family: 'Gowun Dodum', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* 메뉴 링크 */
+.header nav a {
+  font-family: 'Gowun Dodum', sans-serif;
+  font-size: 23px;
+  font-weight: 400;
+  color: #665746;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* 메뉴에 마우스를 올렸을 때 */
+.header nav a:hover {
+  color: #a58b70;
+}
+
+/* Calendar, My Archive 버튼 */
+.header nav button {
+  font-family: 'Gowun Dodum', sans-serif;
+  font-size: 23px;
+  color: #665746;
+  font-weight: 400;
+}
