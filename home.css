@@ -1,4 +1,8 @@
 
+/* ========================================
+   1. 기본 설정
+======================================== */
+
 * {
   margin: 0;
   padding: 0;
@@ -9,9 +13,16 @@ body {
   background: #f8f7f3;
   color: #293b4b;
   font-family: "Noto Serif KR", "Georgia", serif;
+  line-height: 1.7;
 }
 
+
+/* ========================================
+   2. 상단 메뉴
+======================================== */
+
 .main-header {
+  width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -24,10 +35,12 @@ body {
   font-weight: bold;
   color: #293b4b;
   text-decoration: none;
+  letter-spacing: 0.3px;
 }
 
 .main-header nav {
   display: flex;
+  align-items: center;
   gap: 28px;
 }
 
@@ -35,82 +48,154 @@ body {
   text-decoration: none;
   color: #596775;
   font-size: 13px;
-  transition: 0.2s;
+  transition: color 0.25s ease;
 }
 
 .main-header nav a:hover {
   color: #a18a65;
 }
 
-.hero {
+
+/* ========================================
+   3. 첫 화면 소개 영역
+======================================== */
+
+main > .intro {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 105px 20px 90px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
   text-align: center;
-  padding: 105px 20px 75px;
 }
 
-.eyebrow,
+/* 작은 영문 제목 */
+
+.intro .eyebrow {
+  color: #a18a65;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+/* 메인 영어 문구 */
+
+.intro h1 {
+  width: 100%;
+  color: #304255;
+  font-family: "Cormorant Garamond", "Georgia", serif;
+  font-size: clamp(44px, 6vw, 66px);
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+  margin: 0;
+}
+
+/* 별 장식 */
+
+.intro-decoration {
+  color: #b9a17d;
+  font-size: 13px;
+  margin: 24px 0 16px;
+  opacity: 0.7;
+}
+
+/* 소개 문장 */
+
+.intro-description,
+.intro > p:not(.eyebrow):not(.intro-caption) {
+  color: #75818b;
+  font-size: 16px;
+  line-height: 1.9;
+  text-align: center;
+  margin: 0;
+}
+
+/* 장식선 */
+
+.intro-line {
+  width: 42px;
+  height: 1px;
+  background: #c5ad89;
+  margin: 28px auto 20px;
+}
+
+/* 마지막 안내 문장 */
+
+.intro-caption {
+  color: #999186;
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: center;
+  margin: 0;
+}
+
+
+/* ========================================
+   4. 여정 선택 영역
+======================================== */
+
+.path-section {
+  width: 100%;
+  padding: 45px 20px 100px;
+  text-align: center;
+}
+
 .section-label {
   color: #a18a65;
   font-size: 11px;
   letter-spacing: 4px;
 }
 
-.hero h1 {
-  font-size: clamp(42px, 7vw, 72px);
-  line-height: 1.3;
-  margin: 25px 0;
-  font-weight: 500;
-}
-
-.subtitle {
-  color: #7e8990;
-  font-size: 15px;
-}
-
-.hero-line {
-  width: 45px;
-  height: 1px;
-  background: #b5a487;
-  margin: 35px auto;
-}
-
-.welcome {
-  color: #7e8990;
-  font-size: 14px;
-}
-
-.path-section {
-  text-align: center;
-  padding: 30px 20px 100px;
-}
-
 .path-section h2 {
+  color: #304255;
   font-size: 25px;
   font-weight: 500;
   margin: 22px 0 45px;
 }
 
+/* 카드 배치 */
+
 .path-container {
+  width: 100%;
   max-width: 1000px;
-  margin: auto;
+  margin: 0 auto;
+
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 25px;
+
   text-align: left;
 }
+
+/* 카드 공통 디자인 */
 
 .path-card {
   min-height: 350px;
   padding: 38px;
   border-radius: 8px;
+
   color: #293b4b;
   text-decoration: none;
-  transition: transform 0.3s, box-shadow 0.3s;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .path-card:hover {
   transform: translateY(-7px);
   box-shadow: 0 15px 35px #293b4b15;
 }
+
+/* 카드별 배경 */
 
 .verse-card {
   background: #e8eef2;
@@ -120,6 +205,8 @@ body {
   background: #eee9df;
 }
 
+/* 카드 상단 */
+
 .card-top {
   display: flex;
   justify-content: space-between;
@@ -128,23 +215,31 @@ body {
   letter-spacing: 2px;
 }
 
+/* 카드 아이콘 */
+
 .card-icon {
   font-size: 34px;
   margin-top: 38px;
   color: #a18a65;
 }
 
+/* 카드 제목 */
+
 .path-card h3 {
   font-size: 29px;
-  margin: 15px 0;
   font-weight: 500;
+  margin: 15px 0;
 }
+
+/* 카드 설명 */
 
 .path-card p {
   color: #687681;
   font-size: 14px;
   line-height: 2;
 }
+
+/* 카드 링크 */
 
 .card-link {
   display: block;
@@ -153,22 +248,51 @@ body {
   letter-spacing: 2px;
 }
 
+
+/* ========================================
+   5. 함께 나누는 공간
+======================================== */
+
 .community-section {
-  text-align: center;
+  width: 100%;
   padding: 75px 20px 100px;
   background: #f0eee8;
+  text-align: center;
 }
 
 .community-section h2 {
+  color: #304255;
   font-size: 26px;
-  margin: 25px 0 18px;
   font-weight: 500;
+  margin: 25px 0 18px;
 }
 
 .community-section p {
   color: #7e8990;
   font-size: 14px;
 }
+
+/* 함께 나누기 버튼 */
+
+.community-link {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 13px 25px;
+
+  background: #344b60;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+
+  font-size: 13px;
+  transition: background 0.25s ease;
+}
+
+.community-link:hover {
+  background: #a18a65;
+}
+
+/* 준비 중 표시 */
 
 .coming-soon {
   display: inline-block;
@@ -180,39 +304,14 @@ body {
   letter-spacing: 1px;
 }
 
-footer {
-  text-align: center;
-  padding: 35px;
-  color: #969b9e;
-  font-size: 11px;
-  line-height: 2;
-}
 
-@media (max-width: 700px) {
+/* ========================================
+   6. 사용 설명서 페이지
+======================================== */
 
-  .main-header {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .main-header nav {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .path-container {
-    grid-template-columns: 1fr;
-  }
-
-  .hero {
-    padding-top: 75px;
-  }
-
-}
 .manual-container {
   max-width: 850px;
-  margin: auto;
+  margin: 0 auto;
   padding: 0 25px 100px;
 }
 
@@ -246,118 +345,46 @@ footer {
   text-decoration: none;
   color: #a18a65;
 }
-.community-link {
-  display: inline-block;
-  margin-top: 30px;
-  padding: 13px 25px;
-  background: #344b60;
-  color: white;
-  text-decoration: none;
-  border-radius: 5px;
-  font-size: 13px;
-}
 
-/* =========================
-   메인 홈페이지 레이아웃
-========================= */
 
-/* 메인 소개 영역 */
-.intro {
-  width: min(90%, 900px);
-  margin: 0 auto;
-  padding: 95px 20px 55px;
-  box-sizing: border-box;
+/* ========================================
+   7. 하단 영역
+======================================== */
+
+footer {
+  width: 100%;
   text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  padding: 35px;
+  color: #969b9e;
+  font-size: 11px;
+  line-height: 2;
 }
 
-/* EVERYDAY BIBLE STUDY */
-.intro .eyebrow {
-  color: #AD956F;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 5px;
-  margin: 0 0 28px;
-}
 
-/* 메인 영어 문구 */
-.intro h1 {
-  color: #304255;
-  font-family: 'Cormorant Garamond', 'Noto Serif KR', serif;
-  font-size: clamp(42px, 5vw, 64px);
-  line-height: 1.15;
-  font-weight: 600;
-  text-align: center;
-  margin: 0;
-}
+/* ========================================
+   8. 모바일 화면
+======================================== */
 
-/* 작은 별 장식 */
-.intro-decoration {
-  color: #B9A17D;
-  font-size: 13px;
-  margin: 20px 0 12px;
-  opacity: 0.7;
-}
+@media (max-width: 700px) {
 
-/* 소개 문장 */
-.intro > p:not(.eyebrow):not(.intro-caption) {
-  color: #75818B;
-  font-family: 'Noto Serif KR', serif;
-  font-size: 17px;
-  line-height: 1.8;
-  text-align: center;
-  margin: 0;
-}
+  /* 상단 메뉴 */
 
-/* 짧은 장식선 */
-.intro-line {
-  width: 42px;
-  height: 1px;
-  background: #C5AD89;
-  margin: 30px auto 22px;
-}
+  .main-header {
+    flex-direction: column;
+    gap: 20px;
+    padding: 22px 15px;
+  }
 
-/* 아래쪽 안내 문구 */
-.intro .intro-caption {
-  color: #92918A;
-  font-size: 14px;
-  text-align: center;
-  margin: 0;
-}
+  .main-header nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
 
-/* 여정 선택 영역 */
-.journey,
-.choose-journey {
-  width: min(90%, 1000px);
-  margin: 35px auto 55px;
-  text-align: center;
-}
+  /* 첫 화면 */
 
-/* 작은 영문 제목 */
-.journey .eyebrow,
-.choose-journey .eyebrow {
-  color: #AD956F;
-  font-size: 13px;
-  letter-spacing: 5px;
-}
-
-/* 한글 제목 */
-.journey h2,
-.choose-journey h2 {
-  color: #304255;
-  font-family: 'Noto Serif KR', serif;
-  font-size: 29px;
-  font-weight: 500;
-  text-align: center;
-  margin: 20px 0 38px;
-}
-
-/* 작은 화면에서도 가운데 정렬 */
-@media (max-width: 768px) {
-  .intro {
-    padding: 65px 18px 40px;
+  main > .intro {
+    padding: 75px 18px 65px;
   }
 
   .intro .eyebrow {
@@ -366,111 +393,43 @@ footer {
   }
 
   .intro h1 {
-    font-size: 42px;
-  }
-
-  .intro > p:not(.eyebrow):not(.intro-caption) {
-    font-size: 15px;
-  }
-
-  .journey h2,
-  .choose-journey h2 {
-    font-size: 23px;
-  }
-}
-
-/* =================================
-   첫 화면 중앙 정렬 및 간격 조정
-================================= */
-
-main > .intro {
-  width: 100%;
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 100px 20px 85px;
-  box-sizing: border-box;
-
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-
-  text-align: center;
-}
-
-/* 영문 작은 제목 */
-main > .intro .eyebrow {
-  margin: 0 0 28px;
-  color: #AD956F;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 5px;
-  text-align: center;
-}
-
-/* 메인 영문 문구 */
-main > .intro h1 {
-  margin: 0;
-  width: 100%;
-  color: #304255;
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(44px, 5vw, 62px);
-  font-weight: 600;
-  line-height: 1.15;
-  text-align: center;
-}
-
-/* 은은한 별 장식 */
-main > .intro .intro-decoration {
-  margin: 23px 0 18px;
-  color: #B9A17D;
-  font-size: 13px;
-  opacity: 0.7;
-}
-
-/* 첫 번째 설명 */
-main > .intro .intro-description {
-  margin: 0;
-  color: #75818B;
-  font-family: 'Noto Serif KR', serif;
-  font-size: 16px;
-  line-height: 1.8;
-  text-align: center;
-}
-
-/* 장식선 */
-main > .intro .intro-line {
-  width: 40px;
-  height: 1px;
-  margin: 27px auto 20px;
-  background: #C5AD89;
-}
-
-/* 마지막 설명 */
-main > .intro .intro-caption {
-  margin: 0;
-  color: #999186;
-  font-size: 13px;
-  line-height: 1.8;
-  text-align: center;
-}
-
-/* 모바일 화면 */
-@media (max-width: 768px) {
-  main > .intro {
-    padding: 75px 18px 60px;
-  }
-
-  main > .intro .eyebrow {
-    letter-spacing: 3px;
-    font-size: 11px;
-  }
-
-  main > .intro h1 {
     font-size: 43px;
   }
 
-  main > .intro .intro-description {
+  .intro-description,
+  .intro > p:not(.eyebrow):not(.intro-caption) {
     font-size: 14px;
   }
+
+  /* 카드 */
+
+  .path-container {
+    grid-template-columns: 1fr;
+  }
+
+  .path-section {
+    padding: 35px 18px 70px;
+  }
+
+  .path-section h2 {
+    font-size: 22px;
+    margin-bottom: 30px;
+  }
+
+  .path-card {
+    min-height: 320px;
+    padding: 30px;
+  }
+
+  /* 함께 나누기 */
+
+  .community-section {
+    padding: 65px 18px 75px;
+  }
+
+  .community-section h2 {
+    font-size: 22px;
+  }
+
 }
+
