@@ -378,3 +378,99 @@ footer {
     font-size: 23px;
   }
 }
+
+/* =================================
+   첫 화면 중앙 정렬 및 간격 조정
+================================= */
+
+main > .intro {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 100px 20px 85px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+/* 영문 작은 제목 */
+main > .intro .eyebrow {
+  margin: 0 0 28px;
+  color: #AD956F;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  text-align: center;
+}
+
+/* 메인 영문 문구 */
+main > .intro h1 {
+  margin: 0;
+  width: 100%;
+  color: #304255;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(44px, 5vw, 62px);
+  font-weight: 600;
+  line-height: 1.15;
+  text-align: center;
+}
+
+/* 은은한 별 장식 */
+main > .intro .intro-decoration {
+  margin: 23px 0 18px;
+  color: #B9A17D;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* 첫 번째 설명 */
+main > .intro .intro-description {
+  margin: 0;
+  color: #75818B;
+  font-family: 'Noto Serif KR', serif;
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* 장식선 */
+main > .intro .intro-line {
+  width: 40px;
+  height: 1px;
+  margin: 27px auto 20px;
+  background: #C5AD89;
+}
+
+/* 마지막 설명 */
+main > .intro .intro-caption {
+  margin: 0;
+  color: #999186;
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* 모바일 화면 */
+@media (max-width: 768px) {
+  main > .intro {
+    padding: 75px 18px 60px;
+  }
+
+  main > .intro .eyebrow {
+    letter-spacing: 3px;
+    font-size: 11px;
+  }
+
+  main > .intro h1 {
+    font-size: 43px;
+  }
+
+  main > .intro .intro-description {
+    font-size: 14px;
+  }
+}
