@@ -445,18 +445,6 @@ body {
   color: #665746;
 }
 
-/* 메인 화면 로고 */
-.ebs-main-logo {
-  display: block;
-  width: 145px;
-  height: 145px;
-  object-fit: contain;
-  margin: 28px auto 20px;
-  border-radius: 50%;
-  opacity: 0.94;
-  mix-blend-mode: multiply;
-}
-
 /* 은은한 별 장식 */
 .intro-decoration {
   color: #c4b18f;
